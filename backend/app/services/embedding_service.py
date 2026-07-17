@@ -6,4 +6,4 @@ class EmbeddingService:
 
     @classmethod
     def generate_embeddings(cls, chunks):
-        return cls.model.encode(chunks).tolist()
+        return cls.model.encode(chunks).tolist() 
